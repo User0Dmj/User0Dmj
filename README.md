@@ -3,7 +3,7 @@
 **PhD Student in Artificial Intelligence & Machine Learning**  
 Applied AI · Machine Learning · Generative AI · Computer Vision · Software Development
 
-I am an AI/ML researcher with a Master's background in Artificial Intelligence for IoT. I am interested in building practical, understandable, and reproducible software that applies machine learning to real-world problems.
+I have a Master's background in Artificial Intelligence for IoT and am interested in building practical, understandable, and reproducible software that applies AI to real-world problems.
 
 ## Areas of interest
 
@@ -12,30 +12,28 @@ I am an AI/ML researcher with a Master's background in Artificial Intelligence f
 - Computer vision and image understanding
 - Data-driven software and intelligent applications
 
-## Technology
+## Tools and technologies
 
-**Application development:** Python, JavaScript, React, Node.js, Express  
-**AI/ML:** PyTorch, scikit-learn, model evaluation, data preprocessing  
-**Data and infrastructure:** PostgreSQL, Git, GitHub, REST APIs
+**Demonstrated in current repositories:** HTML, CSS, JavaScript, React, Node.js, Express, PostgreSQL, REST APIs, Git and GitHub.
 
-I am continuing to strengthen my practical AI/ML engineering experience through focused, documented projects. I aim to keep implementations lightweight, reproducible, and honest about their limitations.
+**Currently developing:** Python-based machine learning, PyTorch, scikit-learn, model evaluation and practical generative-AI applications.
 
 ## Selected work
 
-| Project | Description | Technologies |
+| Project | Overview | Stack |
 |---|---|---|
-| [Personal Portfolio Website](https://github.com/User0Dmj/MyCv.dj) | Personal website presenting my background and work. | HTML, CSS, JavaScript |
-| [Finance Tracker](https://github.com/User0Dmj/Finance-tracker) | Full-stack personal-finance application; implementation and setup are being refined. | React, Node.js, Express, PostgreSQL |
+| [Personal Portfolio Website](https://github.com/User0Dmj/MyCv.dj) | Responsive personal website presenting my background and selected work. | HTML, CSS, JavaScript |
+| [Finance Tracker](https://github.com/User0Dmj/Finance-tracker) | Full-stack personal-finance application. Repository structure and setup instructions are being refined. | React, Node.js, Express, PostgreSQL |
 
-## Current focus
+## Current direction
 
-Building a small portfolio of practical AI/ML applications, with emphasis on clean implementation, clear documentation, evaluation, and local reproducibility.
+I am building a compact portfolio of practical AI/ML applications. I prioritize clean implementation, clear documentation, measurable evaluation, and honest reporting of project status and limitations.
 
-## Connect
+## Links
 
 - GitHub: [@User0Dmj](https://github.com/User0Dmj)
-- Portfolio: [djeltiilyes.github.io](https://djeltiilyes.github.io/)
+- Personal website: [djeltiilyes.github.io](https://djeltiilyes.github.io/)
 
 ---
 
-*This profile describes my current interests and project work. Project status and demonstrated capabilities are documented in the relevant repositories.*
+*This profile reflects my current background, interests, and repository contents. New projects will be added after their implementations and documentation are verified.*
